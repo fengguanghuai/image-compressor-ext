@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "本地图片压缩工具",
+  "version": "1.0.0",
+  "description": "100% 本地离线图片压缩，优先保持清晰度，精准控制输出体积，适合证件照、扫描件与日常图片处理。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "打开本地图片压缩工具",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
